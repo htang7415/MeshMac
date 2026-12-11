@@ -1,0 +1,9 @@
+name: Feature or integration request
+description: Suggest an improvement or a new cleanup target
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes: { label: Problem, description: "What is taking space or memory, and where?" }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: How can it be told safe to reclaim, description: "Ownership, idleness and official clean-up command if any" }
